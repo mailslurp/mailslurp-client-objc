@@ -1,0 +1,13 @@
+# OAICreateAutomatedInboxPlacementConnectionOptions
+
+## Properties
+Name | Type | Description | Notes
+------------ | ------------- | ------------- | -------------
+**name** | **NSString*** |  | 
+**provider** | **NSString*** |  | 
+**fromEmail** | **NSString*** |  | 
+**smtp** | [**OAIAutomatedInboxPlacementSmtpOptions***](OAIAutomatedInboxPlacementSmtpOptions) |  | [optional] 
+
+[[Back to Model list]](../README#documentation-for-models) [[Back to API list]](../README#documentation-for-api-endpoints) [[Back to README]](../README)
+
+
